@@ -3,7 +3,7 @@ name: Meu primeiro CI-CD
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "principal" ]
   workflow_dispatch:
 
 jobs:
