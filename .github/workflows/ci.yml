@@ -12,7 +12,7 @@ jobs:
 
     steps:
       - name: Baixar codigo
-        uses: actions/checkout@v7
+        uses: actions/checkout@v6
 
       - name: Verificar funcionamento
         run: echo "GitHub Actions funcionando com sucesso!"
